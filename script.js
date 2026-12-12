@@ -46,7 +46,7 @@ function renderStart(){
     <label class="field-label" for="pref">都道府県</label>
     <select id="pref"><option value="">選択してください</option>${prefectures.map(p=>`<option>${p}</option>`).join('')}</select>
     <label class="field-label" for="city">市区町村（任意）</label>
-    <input class="field" id="city" placeholder="例：川崎市高津区" maxlength="30">
+    <input class="field" id="city"  maxlength="30">
     <div class="actions"><button class="btn btn-primary" id="start">診断を始める →</button></div>`;
   document.getElementById('start').onclick=()=>{
     const pref=document.getElementById('pref').value;
